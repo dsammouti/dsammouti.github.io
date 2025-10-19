@@ -1,7 +1,19 @@
-.herosection{
-	height: 50%;
-	background-color:pink;
-	background-image: url(./img/worldscoutconference.jpg);
-	background-size: cover;
-	
+h1,h2,h3,h4,h5,h6{
+	text-align: center;
+	color: black;
+	background-color: yellow ;
+}
+.row {
+	text-align: center;
+}	
+body{
+	background-color: pink;
+}
+p{
+	background-color: yellow;
+	color: black;
+}
+img{
+	border-style: solid;
+	border-color: yellow;
 }
